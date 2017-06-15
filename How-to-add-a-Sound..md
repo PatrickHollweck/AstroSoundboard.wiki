@@ -1,5 +1,3 @@
-#### How to add a Sound.
-
 To add a Sound to the Soundboard you need to follow 4 Steps.
 
 ***
