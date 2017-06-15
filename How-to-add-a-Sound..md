@@ -12,7 +12,7 @@ When you have the sound, you will need to add it to the Resources in the Project
 
 > **3.** Generating JSON MetaData.
 
-In order for the Project to properly detect the Sound. You need to add some Metadata to the new Sound. In the Resources Menu, select the "Strings" option. There will be a "SoundDefinition" entry in the Menu. This option contains a Json object which contains an array of "SoundDefinitions". This metadata will be matched with the sound to provide some extra functionality in the app. Here is sample "Sound" object.
+In order for the Project to properly detect the Sound. You need to add some Metadata to the new Sound. In the Resources Menu, select the "Strings" option. There will be a "SoundDefinition" entry in the Menu. This option contains a Json object which contains an array of "SoundDefinitions". This metadata will be matched with the sound to provide some extra functionality in the app. Here is a sample "Sound" object.
 
 
 ```
