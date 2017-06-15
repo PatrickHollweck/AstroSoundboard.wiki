@@ -15,23 +15,23 @@ When you have the sound, you will need to add it to the Resources in the Project
 In order for the Project to properly detect the Sound. You need to add some Metadata to the new Sound. In the Resources Menu, select the "Strings" option. There will be a "SoundDefinition" entry in the Menu. This option contains a Json object which contains an array of "SoundDefinitions". This metadata will be matched with the sound to provide some extra functionality in the app. Here is a sample "Sound" object.
 
 
-```
+```json
         {
             "sound": {
                 "name": "AW_YEAH_PAPI"
             },
             "info": {
                 "VideoLink": "https://www.youtube.com/embed/4npgppVhcQ4",
-                "Description": "A Kid gets horny in the Middle of the Match"
+                "Description": "A Kid gets horny in the Middle of theMatch"
             }
         },
 ```
 
-The "name" property should exactly match the name of the Sound you added in step 1.
+"name" => should **exactly** match the name of the Sound you added in step 1.
 
-The "VideoLink" property should be the URL to the Video where the Sound originated from. The Videolink should be a youtube "embed" URL this means you need to follow this convention: https://www.youtube.com/embed/[video-id]
+"VideoLink" => property should be the URL to the Video where the Sound originated from. The Videolink should be a youtube "embed" URL this means you need to follow this convention: https://www.youtube.com/embed/[video-id]
 
-The "Description" property is just a string with some Comment or just a description of the Sound.
+"Description" => is just a string with some Comment or just a description of the Sound.
 
 Add the new "Sound JSON" object in the list. The JSON MUST be valid.
 
