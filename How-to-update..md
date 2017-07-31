@@ -1,4 +1,4 @@
-### This is a small guide for myself since I seem to forget how to update correctly.
+##### This is a small guide for myself since I seem to forget how to update correctly.
 > - 0 -> Test
 
 Test if the Soundboard is working properly
